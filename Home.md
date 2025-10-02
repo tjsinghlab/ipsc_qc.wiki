@@ -1,6 +1,6 @@
 <html><head></head><body><h1>Home (Overview)</h1>
 <p>Welcome to the <strong>iPSC QC Pipeline</strong> wiki!<br>
-This pipeline processes raw bulk RNA sequencing data (FASTQ) using <code inline="">fastqc</code>, STAR alignment, and RSEM. It performs germline variant calling with GATK, cancer mutation calling (COSMIC oncogenes), eSNPKaryotyping, mycoplasma detection, PACNet classification, and outlier assessment.</p>
+This pipeline processes raw bulk RNA sequencing data (FASTQ) using fastqc, STAR alignment, and RSEM. It performs germline variant calling with GATK, cancer mutation calling (using the COSMIC oncogene mutation database), eSNPKaryotyping, mycoplasma detection, PACNet classification, and outlier assessment.</p>
 
 <hr>
 <h1>Requirements</h1>
