@@ -4,25 +4,25 @@ This pipeline processes raw bulk RNA sequencing data (FASTQ) using <code inline=
 <p><strong>Quick Links:</strong></p>
 <ul>
 <li>
-<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/c/Requirements">Requirements</a></p>
+<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/Requirements">Requirements</a></p>
 </li>
 <li>
-<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/c/Inputs">Inputs</a></p>
+<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/Inputs">Inputs</a></p>
 </li>
 <li>
-<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/c/Running-the-Pipeline">Running the Pipeline</a></p>
+<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/Running-the-Pipeline">Running the Pipeline</a></p>
 </li>
 <li>
-<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/c/Outputs">Outputs</a></p>
+<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/Outputs">Outputs</a></p>
 </li>
 <li>
-<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/c/Tutorial-Example-Run">Tutorial / Example Run</a></p>
+<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/Tutorial-Example-Run">Tutorial / Example Run</a></p>
 </li>
 <li>
-<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/c/Output-Interpretation">Output Interpretation</a></p>
+<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/Output-Interpretation">Output Interpretation</a></p>
 </li>
 <li>
-<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/c/Directory-Structure">Directory Structure</a></p>
+<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/Directory-Structure">Directory Structure</a></p>
 </li>
 </ul>
 <hr>
