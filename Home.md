@@ -190,6 +190,7 @@ wget https://example.org/test_R2.fastq.gz
 <h3>1. <strong>Cancer Mutation Plot (COSMIC)</strong></h3>
 <ul>
 <li>
+<img width="1217" height="610" alt="Screenshot 2025-10-02 at 10 38 27 AM" src="https://github.com/user-attachments/assets/4eee8317-2c8d-452e-8add-9316501b3d14" />
 <p><strong>X-axis:</strong> Oncogenes</p>
 </li>
 <li>
@@ -205,6 +206,7 @@ wget https://example.org/test_R2.fastq.gz
 <h3>2. <strong>eSNPKaryotyping Plots</strong></h3>
 <ul>
 <li>
+<img width="1145" height="634" alt="Screenshot 2025-10-02 at 10 34 21 AM" src="https://github.com/user-attachments/assets/81a3143b-2c29-4252-b75a-257da1012b7c" />
 <p><strong>Colored segments:</strong> Copy number variations across chromosomes</p>
 </li>
 <li>
@@ -214,6 +216,7 @@ wget https://example.org/test_R2.fastq.gz
 <h3>3. <strong>PACNet Heatmap</strong></h3>
 <ul>
 <li>
+<img width="6000" height="1000" alt="PACNet_heatmap-8" src="https://github.com/user-attachments/assets/ce8c2eef-9894-4b87-981b-950140156252" />
 <p><strong>Rows:</strong> Genes / features</p>
 </li>
 <li>
@@ -229,6 +232,7 @@ wget https://example.org/test_R2.fastq.gz
 <h3>4. <strong>Mycoplasma Detection Plot</strong></h3>
 <ul>
 <li>
+<img width="488" height="78" alt="Screenshot 2025-10-02 at 10 40 39 AM" src="https://github.com/user-attachments/assets/8195bfaf-a460-4fab-b0f8-605e2b97fc0d" />
 <p><strong>Bars:</strong> Alignment fraction of reads mapping to mycoplasma genome</p>
 </li>
 <li>
@@ -238,6 +242,7 @@ wget https://example.org/test_R2.fastq.gz
 <h3>5. <strong>Outlier Analysis</strong></h3>
 <ul>
 <li>
+<img width="760" height="582" alt="Screenshot 2025-10-02 at 10 42 11 AM" src="https://github.com/user-attachments/assets/bfde7e65-3904-4794-bd2b-749aeff2b40e" />
 <p>Produces PCA plots and distance matrices</p>
 </li>
 <li>
