@@ -72,7 +72,7 @@ Cosmic Database: user **must** create an account with COSMIC and request access,
 Directory with dbSNP build 142 common SNP files (GTF format), one per chromosome. Human: X = 23, Y = 24. Source: UCSC Table Browser, snp142common table.
 
 ### genes.txt
-File containing a list of oncogenes for assessment. Lives in this repo; download into your /ref dir (the one you provide to the --ref_dir argument), and add whichever genes you want analyzed against COSMIC.
+File containing a list of oncogenes for assessment. Lives in this repo; download into your /ref dir, and add whichever oncogenes you want analyzed against COSMIC.
 
 ## Step 2: Download iPSC QC Image as Singularity image (HPC-compatible)
 ```singularity pull ipsc_qc.sif docker://kjakubiak16/ipsc_qc:latest```
@@ -139,68 +139,31 @@ output_dir
 This section helps interpret key outputs:
 
 ### 1. **Cancer Mutation Plot (COSMIC)**
-
+<img width="1217" height="610" alt="Screenshot 2025-10-02 at 10 38 27 AM" src="https://github.com/user-attachments/assets/be6301f0-d99e-482c-825d-8b19d0187b46" />
 * **X-axis:** Oncogenes
 * **Y-axis:** Mutation frequency
 * **Red dots:** Detected mutations in your sample
 * **Interpretation:** High density = higher likelihood of oncogenic mutation burden.
 
-### 2. **eSNPKaryotyping Plots**
-
+### 2. **eSNPKaryotyping Plot**
+<img width="1145" height="634" alt="Screenshot 2025-10-02 at 10 34 21 AM" src="https://github.com/user-attachments/assets/3df1d16f-3c74-4773-b751-779b5d88725f" />
 * **Colored segments:** Copy number variations across chromosomes
 * **Interpretation:** Deviations from diploid baseline suggest chromosomal gains/losses.
 
 ### 3. **PACNet Heatmap**
-
+<img width="6000" height="900" alt="PACNet_heatmap-8" src="https://github.com/user-attachments/assets/13347bf2-b899-4625-9fa3-47b28321fbc5" />
 * **Rows:** Genes / features
 * **Columns:** Reference vs. test samples
 * **Color intensity:** Classification confidence
 * **Interpretation:** Closer clustering with iPSC references = higher quality pluripotent state.
 
 ### 4. **Mycoplasma Detection Plot**
-
-* **Bars:** Alignment fraction of reads mapping to mycoplasma genome
+<img width="488" height="78" alt="Screenshot 2025-10-02 at 10 40 39 AM" src="https://github.com/user-attachments/assets/6560bee9-0434-4dbb-9c35-16b7feb4947b" />* **Bars:** Alignment fraction of reads mapping to mycoplasma genome
 * **Interpretation:** A high proportion indicates contamination.
 
 ### 5. **Outlier Analysis**
-
+<img width="760" height="582" alt="Screenshot 2025-10-02 at 10 42 11 AM" src="https://github.com/user-attachments/assets/5ce3bd67-b331-4cd4-a392-dfc235e0f155" />
 * Produces PCA plots and distance matrices
 * Outliers are flagged visually in scatterplots.
 
 ---
-
-# Directory Structure (Repo)
-
-```
-src
-  ├── basic_pipeline
-       ├── docker_image_structure
-       ├── docker-compose.yaml
-       ├── Dockerfile_slim
-       ├── modules
-       │   ├── cancer_mutation_calling
-       │   │   └── COSMIC_cancer_mutation_calling.r
-       │   ├── eSNPKaryotyping
-       │   │   └── run_eSNPKaryotyping.R
-       │   ├── mycoplasma_detection
-       │   │   └── detect_mycoplasma.sh
-       │   ├── outlier_detection
-       │   │   └── outlier_detection.R
-       │   ├── PACNet
-       │   │   └── run_pacnet.R
-       │   └── preprocessing
-       │       └── wdlplay
-       │           ├── warp-pipelines
-       │           │   ├── bulk_RNAseq_preprocess
-       │           │   │   ├── RNAseq_pipeline_fastq.wdl
-       │           │   │   └── ...
-       │           │   └── GATK_variant_calling
-       │           │       ├── gatk4-rna-best-practices.wdl
-       │           │       └── ...
-       ├── pipeline_runner.sh
-       ├── ref_files
-       │   └── genes.txt
-       ├── report_builder.R
-       └── tarballs
-           └── CellNet_master.tar.gz
-```
