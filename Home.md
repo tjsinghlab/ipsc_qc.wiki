@@ -359,22 +359,35 @@ This pipeline processes raw bulk RNA sequencing data (FASTQ) using `fastqc`, STA
 
 # Running the Pipeline
 
-```bash
-# Download Docker image as Singularity image (HPC-compatible):
-singularity pull ipsc_qc.sif docker://kjakubiak16/ipsc_qc:latest
+## Step 1: Download Required Files
 
-# Run with Singularity:
+### Cosmic_CancerGeneCensus_Tsv_v101_GRCh37.tar
+Cosmic Database: user **must** create an account with COSMIC and request access, which can be done at ```https://cancer.sanger.ac.uk/cosmic/download/cosmic```
+
+### chr/
+Directory with dbSNP build 142 common SNP files (GTF format), one per chromosome. Human: X = 23, Y = 24. Source: UCSC Table Browser, snp142common table.
+
+### genes.txt
+File containing a list of oncogenes for assessment. Lives in this repo; download into your /ref dir (the one you provide to the --ref_dir argument), and add whichever genes you want analyzed against COSMIC.
+
+## Step 2: Download iPSC QC Image as Singularity image (HPC-compatible)
+```singularity pull ipsc_qc.sif docker://kjakubiak16/ipsc_qc:latest```
+
+## Step 3: Run Pipeline
+
+```bash
 singularity exec \
-  -B ./path/to/fastqs:/data \
-  -B ./path/to/ref_dir:/ref \
-  -B ./path/to/COSMIC_DB:/cosmic \
-  -B ./path/to/output_dir:/output \
-  ipsc_qc.sif \
-  /pipeline/pipeline_runner.sh \
-    --fastq_dir /data \
-    --output_dir /output \
-    --ref_dir /ref \
-    --cosmic_dir /cosmic
+  -B ./path/to/fastq_directory:/data \ # bind directory containing bulk RNAseq fastq.gz files
+  -B ./path/to/ref_dir:/ref \ # bind directory containing reference files
+  -B ./path/to/cosmic_files:/cosmic \ # bind directory containing COSMIC database downloads
+  -B ./path/to/outputs:/output \ # bind directory where pipeline outputs will go
+  ipsc_qc.sif \ # singularity image
+  /pipeline/pipeline_runner.sh \ # pipeline runner command
+    --fastq_dir /data \ # pass bound fastq directory
+    --output_dir /output\ # pass bound output directory
+    --ref_dir /ref \ # pass bound reference directory
+    --cosmic_dir /cosmic \ # pass bound COSMIC directory
+    --project project_name # pass project name (optional)
 ```
 
 ---
@@ -414,52 +427,6 @@ output_dir
   │    └── preprocessing
   └── sample_02
 ```
-
----
-
-# Tutorial / Example Run
-
-This tutorial demonstrates running the pipeline on your dataset.
-
-## Step 1: Download Required Files
-
-### Cosmic_CancerGeneCensus_Tsv_v101_GRCh37.tar
-Cosmic Database: user **must** create an account with COSMIC and request access, which can be done at ```https://cancer.sanger.ac.uk/cosmic/download/cosmic```
-
-### chr/
-Directory with dbSNP build 142 common SNP files (GTF format), one per chromosome. Human: X = 23, Y = 24. Source: UCSC Table Browser, snp142common table.
-
-### genes.txt
-File containing a list of oncogenes for assessment. Lives in this repo; download into your /ref dir (the one you provide to the --ref_dir argument), and add whichever genes you want analyzed against COSMIC.
-
-## Step 2: Run Pipeline
-
-```bash
-singularity exec \
-  -B ./path/to/fastq_directory:/data \ # bind directory containing bulk RNAseq fastq.gz files
-  -B ./path/to/ref_dir:/ref \ # bind directory containing reference files
-  -B ./path/to/cosmic_files:/cosmic \ # bind directory containing COSMIC database downloads
-  -B ./path/to/outputs:/output \ # bind directory where pipeline outputs will go
-  ipsc_qc.sif \ # singularity image
-  /pipeline/pipeline_runner.sh \ # pipeline runner command
-    --fastq_dir /data \ # pass bound fastq directory
-    --output_dir /output\ # pass bound output directory
-    --ref_dir /ref \ # pass bound reference directory
-    --cosmic_dir /cosmic \ # pass bound COSMIC directory
-    --project project_name # pass project name (optional)
-```
-
-## Step 3: Check Logs
-
-```bash
-less outputs/logs/preprocessing_sample.log
-```
-
-## Step 4: Inspect Outputs
-
-* **`/outputs/test_run/sample_01/cosmic_calling/CancerMutationPlot.pdf`** → Mutation plot
-* **`/outputs/test_run/sample_01/mycoplasma/mycoplasma_alignment_summary.png`** → Mycoplasma contamination check
-* **`/outputs/test_run/pacnet/PACNet_heatmap.png`** → Classification heatmap
 
 ---
 
