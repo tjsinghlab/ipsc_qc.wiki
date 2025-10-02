@@ -11,9 +11,6 @@ This pipeline processes raw bulk RNA sequencing data (FASTQ) using `fastqc`, STA
 
 * `Cosmic_CancerGeneCensus_Tsv_v101_GRCh37.tar`
 * `chr/` (dbSNP build 142 common SNP files in GTF format, one per chromosome)
-
-## Reference Files (provided via `--ref_dir`, default: `./ref`)
-
 * `genes.txt` (oncogene list for COSMIC analysis)
 
 **If missing, these files will be auto-downloaded into `ref_dir`:**
