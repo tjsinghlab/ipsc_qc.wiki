@@ -45,7 +45,7 @@ This pipeline processes raw bulk RNA sequencing data (FASTQ) using `fastqc`, STA
 | `--ref_dir`    | Reference directory        | `/refs`           | Yes      |
 | `--fastq_dir`  | Input FASTQ directory      | `./fastq`         | Yes      |
 | `--output_dir` | Output directory           | `./outputs`       | No       |
-| `--cosmic_dir` | COSMIC reference directory | `cosmic`          | No       |
+| `--cosmic_dir` | COSMIC reference directory | `./cosmic`        | No       |
 | `--project`    | Project name               | `default_project` | No       |
 
 ---
