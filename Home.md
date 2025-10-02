@@ -419,37 +419,40 @@ output_dir
 
 # Tutorial / Example Run
 
-This tutorial demonstrates running the pipeline on a **small public test dataset**.
+This tutorial demonstrates running the pipeline on your dataset.
 
-## Step 1: Download Example FASTQ
+## Step 1: Download Required Files
 
-```bash
-mkdir test_data && cd test_data
-wget https://example.org/test_R1.fastq.gz
-wget https://example.org/test_R2.fastq.gz
-```
+### Cosmic_CancerGeneCensus_Tsv_v101_GRCh37.tar
+Cosmic Database: user **must** create an account with COSMIC and request access, which can be done at ```https://cancer.sanger.ac.uk/cosmic/download/cosmic```
+
+### chr/
+Directory with dbSNP build 142 common SNP files (GTF format), one per chromosome. Human: X = 23, Y = 24. Source: UCSC Table Browser, snp142common table.
+
+### genes.txt
+File containing a list of oncogenes for assessment. Lives in this repo; download into your /ref dir (the one you provide to the --ref_dir argument), and add whichever genes you want analyzed against COSMIC.
 
 ## Step 2: Run Pipeline
 
 ```bash
 singularity exec \
-  -B ./test_data:/data \
-  -B ./ref:/ref \
-  -B ./cosmic:/cosmic \
-  -B ./outputs:/output \
-  ipsc_qc.sif \
-  /pipeline/pipeline_runner.sh \
-    --fastq_dir /data \
-    --output_dir /output/test_run \
-    --ref_dir /ref \
-    --cosmic_dir /cosmic \
-    --project tutorial_demo
+  -B ./path/to/fastq_directory:/data \ # bind directory containing bulk RNAseq fastq.gz files
+  -B ./path/to/ref_dir:/ref \ # bind directory containing reference files
+  -B ./path/to/cosmic_files:/cosmic \ # bind directory containing COSMIC database downloads
+  -B ./path/to/outputs:/output \ # bind directory where pipeline outputs will go
+  ipsc_qc.sif \ # singularity image
+  /pipeline/pipeline_runner.sh \ # pipeline runner command
+    --fastq_dir /data \ # pass bound fastq directory
+    --output_dir /output\ # pass bound output directory
+    --ref_dir /ref \ # pass bound reference directory
+    --cosmic_dir /cosmic \ # pass bound COSMIC directory
+    --project project_name # pass project name (optional)
 ```
 
 ## Step 3: Check Logs
 
 ```bash
-less outputs/test_run/logs/preprocessing_sample.log
+less outputs/logs/preprocessing_sample.log
 ```
 
 ## Step 4: Inspect Outputs
