@@ -4,25 +4,25 @@ This pipeline processes raw bulk RNA sequencing data (FASTQ) using <code inline=
 <p><strong>Quick Links:</strong></p>
 <ul>
 <li>
-<p><a href="https://chatgpt.com/c/Requirements">Requirements</a></p>
+<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/c/Requirements">Requirements</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/Inputs">Inputs</a></p>
+<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/c/Inputs">Inputs</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/Running-the-Pipeline">Running the Pipeline</a></p>
+<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/c/Running-the-Pipeline">Running the Pipeline</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/Outputs">Outputs</a></p>
+<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/c/Outputs">Outputs</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/Tutorial-Example-Run">Tutorial / Example Run</a></p>
+<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/c/Tutorial-Example-Run">Tutorial / Example Run</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/Output-Interpretation">Output Interpretation</a></p>
+<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/c/Output-Interpretation">Output Interpretation</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/Directory-Structure">Directory Structure</a></p>
+<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/c/Directory-Structure">Directory Structure</a></p>
 </li>
 </ul>
 <hr>
@@ -307,13 +307,13 @@ This pipeline processes raw bulk RNA sequencing data (FASTQ) using `fastqc`, STA
 
 **Quick Links:**
 
-* [[Requirements](https://chatgpt.com/c/Requirements)](Requirements)
-* [[Inputs](https://chatgpt.com/c/Inputs)](Inputs)
-* [[Running the Pipeline](https://chatgpt.com/c/Running-the-Pipeline)](Running-the-Pipeline)
-* [[Outputs](https://chatgpt.com/c/Outputs)](Outputs)
-* [[Tutorial / Example Run](https://chatgpt.com/c/Tutorial-Example-Run)](Tutorial-Example-Run)
-* [[Output Interpretation](https://chatgpt.com/c/Output-Interpretation)](Output-Interpretation)
-* [[Directory Structure](https://chatgpt.com/c/Directory-Structure)](Directory-Structure)
+* [[Requirements](https://github.com/tjsinghlab/ipsc_qc/wiki/Home/c/Requirements)](Requirements)
+* [[Inputs](https://github.com/tjsinghlab/ipsc_qc/wiki/Home/c/Inputs)](Inputs)
+* [[Running the Pipeline](https://github.com/tjsinghlab/ipsc_qc/wiki/Home/c/Running-the-Pipeline)](Running-the-Pipeline)
+* [[Outputs](https://github.com/tjsinghlab/ipsc_qc/wiki/Home/c/Outputs)](Outputs)
+* [[Tutorial / Example Run](https://github.com/tjsinghlab/ipsc_qc/wiki/Home/c/Tutorial-Example-Run)](Tutorial-Example-Run)
+* [[Output Interpretation](https://github.com/tjsinghlab/ipsc_qc/wiki/Home/c/Output-Interpretation)](Output-Interpretation)
+* [[Directory Structure](https://github.com/tjsinghlab/ipsc_qc/wiki/Home/c/Directory-Structure)](Directory-Structure)
 
 ---
 
