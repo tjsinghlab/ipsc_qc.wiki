@@ -151,7 +151,7 @@ This section helps interpret key outputs:
 * **Interpretation:** Deviations from diploid baseline suggest chromosomal gains/losses.
 
 ### 3. **PACNet Heatmap**
-<img width="6000" height="900" alt="PACNet_heatmap-8" src="https://github.com/user-attachments/assets/13347bf2-b899-4625-9fa3-47b28321fbc5" />
+<img width="6000" height="500" alt="PACNet_heatmap-8" src="https://github.com/user-attachments/assets/13347bf2-b899-4625-9fa3-47b28321fbc5" />
 * **Rows:** Genes / features
 * **Columns:** Reference vs. test samples
 * **Color intensity:** Classification confidence
