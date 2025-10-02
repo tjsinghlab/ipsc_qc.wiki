@@ -1,30 +1,7 @@
 <html><head></head><body><h1>Home (Overview)</h1>
 <p>Welcome to the <strong>iPSC QC Pipeline</strong> wiki!<br>
 This pipeline processes raw bulk RNA sequencing data (FASTQ) using <code inline="">fastqc</code>, STAR alignment, and RSEM. It performs germline variant calling with GATK, cancer mutation calling (COSMIC oncogenes), eSNPKaryotyping, mycoplasma detection, PACNet classification, and outlier assessment.</p>
-<p><strong>Quick Links:</strong></p>
-<ul>
-<li>
-<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/Requirements">Requirements</a></p>
-</li>
-<li>
-<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/Inputs">Inputs</a></p>
-</li>
-<li>
-<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/Running-the-Pipeline">Running the Pipeline</a></p>
-</li>
-<li>
-<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/Outputs">Outputs</a></p>
-</li>
-<li>
-<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/Tutorial-Example-Run">Tutorial / Example Run</a></p>
-</li>
-<li>
-<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/Output-Interpretation">Output Interpretation</a></p>
-</li>
-<li>
-<p><a href="https://github.com/tjsinghlab/ipsc_qc/wiki/Home/Directory-Structure">Directory Structure</a></p>
-</li>
-</ul>
+
 <hr>
 <h1>Requirements</h1>
 <h2>Reference COSMIC Database Files (provided via <code inline="">--cosmic_dir</code>, default: <code inline="">./cosmic</code>)</h2>
