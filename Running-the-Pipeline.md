@@ -12,11 +12,12 @@ This pipeline processes raw bulk RNA sequencing data (FASTQ) using `fastqc`, STA
 * `Cosmic_CancerGeneCensus_Tsv_v101_GRCh37.tar`
 * `chr/` (dbSNP build 142 common SNP files in GTF format, one per chromosome)
 * `genes.txt` (oncogene list for COSMIC analysis)
+* GTEX References (`Homo_sapiens_assembly38_noALT_noHLA_noDecoy.fasta`, `Homo_sapiens_assembly38_noALT_noHLA_noDecoy.fasta.fai`, `Homo_sapiens_assembly38_noALT_noHLA_noDecoy.dict`, `gencode.v39.GRCh38.genes.collapsed_only` (requester pays enabled; cannot be universally downloaded within pipeline))
+
 
 **If missing, these files will be auto-downloaded into `ref_dir`:**
 
 * STAR and RSEM references (`star_index_oh75`, `rsem_reference`)
-* Gencode annotations (`gencode.v39.GRCh38.genes.collapsed_only.gtf`)
 * Human reference FASTA + indices (`Homo_sapiens_assembly38...`)
 * dbSNP VCF (`Homo_sapiens_assembly38.dbsnp138.vcf`)
 * Known indels (`Mills_and_1000G...`, `known_indels.vcf.gz`)
@@ -59,6 +60,18 @@ Directory with dbSNP build 142 common SNP files (GTF format), one per chromosome
 
 ### ./ref/genes.txt
 File containing a list of oncogenes for assessment. Lives in this repo; download into your /ref dir, and add whichever oncogenes you want analyzed against COSMIC.
+
+### GTEX Reference Files
+Use the following code, and specify requester pays bucket (replace [PROJECT_ID] with your bucket):
+```
+gsutil -m -u [PROJECT_ID] cp \
+  "gs://gtex-resources/references/Homo_sapiens_assembly38_noALT_noHLA_noDecoy.dict" \
+  "gs://gtex-resources/references/Homo_sapiens_assembly38_noALT_noHLA_noDecoy.fasta" \
+  "gs://gtex-resources/references/Homo_sapiens_assembly38_noALT_noHLA_noDecoy.fasta.fai" \
+  "gs://gtex-resources/GENCODE/gencode.v39.GRCh38.genes.collapsed_only.gtf" \
+"gs://gtex-resources/GENCODE/gencode.v39.GRCh38.genes.collapsed_only.gtf"
+  ./ref
+```
 
 ## Step 2: Download iPSC QC Image as Singularity image (HPC-compatible)
 ```singularity pull ipsc_qc.sif docker://kjakubiak16/ipsc_qc:latest```
