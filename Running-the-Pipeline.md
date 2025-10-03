@@ -10,12 +10,16 @@ This pipeline processes raw bulk RNA sequencing data (FASTQ) using `fastqc`, STA
 **Must be provided by user:**
 
 * `Cosmic_CancerGeneCensus_Tsv_v101_GRCh37.tar`
+
+## Reference Files (provided via `--ref_dir`, default: `./ref`)
+
+**Must be provided by user:**
+
 * `chr/` (dbSNP build 142 common SNP files in GTF format, one per chromosome)
 * `genes.txt` (oncogene list for COSMIC analysis)
 * GTEX References (`Homo_sapiens_assembly38_noALT_noHLA_noDecoy.fasta`, `Homo_sapiens_assembly38_noALT_noHLA_noDecoy.fasta.fai`, `Homo_sapiens_assembly38_noALT_noHLA_noDecoy.dict`, `gencode.v39.GRCh38.genes.collapsed_only` (requester pays enabled; cannot be universally downloaded within pipeline))
 
-
-**If missing, these files will be auto-downloaded into `ref_dir`:**
+**If missing, the following files will be auto-downloaded into `ref_dir`:**
 
 * STAR and RSEM references (`star_index_oh75`, `rsem_reference`)
 * Human reference FASTA + indices (`Homo_sapiens_assembly38...`)
