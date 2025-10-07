@@ -10,14 +10,27 @@ This pipeline processes raw bulk RNA sequencing data (FASTQ) using `fastqc`, STA
 **Must be provided by user:**
 
 * `Cosmic_CancerGeneCensus_Tsv_v101_GRCh37.tar`
+Cosmic Database: user **must** create an account with COSMIC and request access, which can be done at ```https://cancer.sanger.ac.uk/cosmic/download/cosmic```
 
 ## Reference Files (provided via `--ref_dir`, default: `./ref`)
 
 **Must be provided by user:**
 
-* `chr/` (dbSNP build 142 common SNP files in GTF format, one per chromosome)
-* `genes.txt` (oncogene list for COSMIC analysis)
+* `chr/` (Directory with dbSNP build 142 common SNP files (GTF format), one per chromosome. Human: X = 23, Y = 24. Source: UCSC Table Browser, snp142common table.)
+
+* `genes.txt` (File containing a list of oncogenes for assessment. Lives in this repo; download into your /ref dir, and add whichever oncogenes you want analyzed against COSMIC.)
+
 * GTEX References (`Homo_sapiens_assembly38_noALT_noHLA_noDecoy.fasta`, `Homo_sapiens_assembly38_noALT_noHLA_noDecoy.fasta.fai`, `Homo_sapiens_assembly38_noALT_noHLA_noDecoy.dict`, `gencode.v39.GRCh38.genes.collapsed_only` (requester pays enabled; cannot be universally downloaded within pipeline))
+Use the following code, and specify requester pays bucket (replace [PROJECT_ID] with your bucket):
+```
+gsutil -m -u [PROJECT_ID] cp \
+  "gs://gtex-resources/references/Homo_sapiens_assembly38_noALT_noHLA_noDecoy.dict" \
+  "gs://gtex-resources/references/Homo_sapiens_assembly38_noALT_noHLA_noDecoy.fasta" \
+  "gs://gtex-resources/references/Homo_sapiens_assembly38_noALT_noHLA_noDecoy.fasta.fai" \
+  "gs://gtex-resources/GENCODE/gencode.v39.GRCh38.genes.collapsed_only.gtf" \
+"gs://gtex-resources/GENCODE/gencode.v39.GRCh38.genes.collapsed_only.gtf"
+  ./ref
+```
 
 **If missing, the following files will be auto-downloaded into `ref_dir`:**
 
