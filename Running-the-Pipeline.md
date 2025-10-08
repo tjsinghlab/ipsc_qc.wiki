@@ -16,7 +16,7 @@ Cosmic Database: user **must** create an account with COSMIC and request access,
 
 **Must be provided by user:**
 
-* `chr/` (Directory with dbSNP build 142 common SNP files (GTF format), one per chromosome. Human: X = 23, Y = 24. Source: [UCSC Table Browser] (https://genome.ucsc.edu/cgi-bin/hgTables), snp142common table.) 
+* `chr/` (Directory with dbSNP build 142 common SNP files (GTF format), one per chromosome. Human: X = 23, Y = 24. Source: [UCSC Table Browser](https://genome.ucsc.edu/cgi-bin/hgTables), snp142common table.) 
 <img width="786" height="119" alt="image" src="https://github.com/user-attachments/assets/1cacaa6a-783c-48a5-9248-8e3d08c76810" />
 
 
