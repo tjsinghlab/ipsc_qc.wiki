@@ -158,7 +158,7 @@ This section helps interpret key outputs:
 
 ### 1. **Cancer Mutation Plot (COSMIC)**
 
-<img width="4200" height="2100" alt="CancerMutationPlot-5" src="https://github.com/user-attachments/assets/fe4c5974-7d6f-489a-9758-f2c0f9d3f7d5" />
+<img width="4200" height="600" alt="CancerMutationPlot-5" src="https://github.com/user-attachments/assets/fe4c5974-7d6f-489a-9758-f2c0f9d3f7d5" />
 
 * **X-axis:** Oncogenes
 * **Y-axis:** Mutation frequency
