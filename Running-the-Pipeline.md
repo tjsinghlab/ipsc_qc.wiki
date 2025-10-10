@@ -57,13 +57,13 @@ gsutil -m -u [PROJECT_ID] cp \
 
 ## Input Directories
 
-| Argument       | Description                | Default           | Required |
-| -------------- | -------------------------- | ----------------- | -------- |
-| `--ref_dir`    | Reference directory        | `/refs`           | Yes      |
-| `--fastq_dir`  | Input FASTQ directory      | `./fastq`         | Yes      |
-| `--output_dir` | Output directory           | `./outputs`       | No       |
-| `--cosmic_dir` | COSMIC reference directory | `./cosmic`        | No       |
-| `--project`    | Project name               | `default_project` | No       |
+| Argument       | Description                | Default           |
+| -------------- | -------------------------- | ----------------- |
+| `--ref_dir`    | Reference directory        | `/refs`           |
+| `--fastq_dir`  | Input FASTQ directory      | `./fastq`         |
+| `--output_dir` | Output directory           | `./outputs`       |
+| `--cosmic_dir` | COSMIC reference directory | `./cosmic`        |
+| `--project`    | Project name               | `default_project` |
 
 ---
 
