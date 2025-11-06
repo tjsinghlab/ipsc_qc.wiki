@@ -17,7 +17,7 @@ Cosmic Database: user **must** create an account with COSMIC and request access,
 **Must be provided by user:**
 
 * `chr/` (Directory with dbSNP build 142 common SNP files (GTF format), one per chromosome. Human: X = 23, Y = 24. Source: [UCSC Table Browser](https://genome.ucsc.edu/cgi-bin/hgTables), snp142common table.) 
-<img width="786" height="119" alt="image" src="https://github.com/user-attachments/assets/1cacaa6a-783c-48a5-9248-8e3d08c76810" />
+
 <img width="704" height="541" alt="Screenshot 2025-11-06 at 2 09 34 PM" src="https://github.com/user-attachments/assets/7a4e6306-cdb2-49e0-9d5e-f435f822df5c" />
 
 A single table can be downloaded by clicking "Get output" with the above selections. This can then be parsed into individual files for each chromosome using command `awk ' !/^#/ { print > $1 ".gtf" }`. The final desired output is a directory at /ref/chr/ containing 24 chromosome files (rename chrX and chrY to chr23 and chr24).
