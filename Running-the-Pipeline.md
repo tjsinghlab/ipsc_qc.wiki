@@ -169,7 +169,10 @@ This section helps interpret key outputs:
 
 <img width="1620" height="900" alt="image" src="https://github.com/user-attachments/assets/9983c900-62ec-4258-a22e-bace81827eb2" />
 
-* **This png file contains information for all samples to show you representative QC metrics across all samples.**
+* **X-axis:** Samples
+* **Y-axis (Mutation Counts):** Number of mutations, based on the COSMIC database, for each gene provided to the cancer mutation detection module. Number of mutations are calculated as total mutations, as well as by number of "frame" mutations, which includes frameshift variants and in-frame deletions.
+* **Y-axis (QC Metrics):** Representative metrics measured on a scale of 0-1, including "esc" score derived from PACNet, fraction abnormal karyotype derived from eSNPKaryotyping (proportion of SNP locations where karyotype !=10), and total mycoplasma percent alignment, which sums the % alignment across all M. hyorhinis, orale, and fermentans.
+* **Interpretation: Use this heatmap to compare samples at a glance based on representative QC metrics.**
 
 ### 3. **Cancer Mutation Plot (COSMIC)**
 
