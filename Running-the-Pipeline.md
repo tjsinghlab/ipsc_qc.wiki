@@ -122,6 +122,9 @@ singularity exec \
 
 ```
 output_dir
+  ├── Pipeline_Summary_Report.html
+  ├── final_summary_heatmap.png
+  ├── final_summary_table.tsv
   ├── logs
   │    ├── ekaryo_sample_01.log
   │    ├── cancer_mutation_mapping_sample_01.log
@@ -158,7 +161,15 @@ output_dir
 
 This section helps interpret key outputs:
 
-### 1. **Cancer Mutation Plot (COSMIC)**
+### 1. **Pipeline Summary Report**
+
+* **This html file contains summary plots for each QC module, all in one document. Plots are organized by sample.**
+
+### 2. **Summary Heatmap**
+
+* **This png file contains information for all samples to show you representative QC metrics across all samples.**
+
+### 3. **Cancer Mutation Plot (COSMIC)**
 
 <img width="4200" height="600" alt="CancerMutationPlot-5" src="https://github.com/user-attachments/assets/fe4c5974-7d6f-489a-9758-f2c0f9d3f7d5" />
 
@@ -168,7 +179,7 @@ This section helps interpret key outputs:
 * **Interpretation:** Higher numbers of mutations in cancer genes, depending on mutation type, can increase chances of your cell line becoming cancerous and overly proliferative.
 
 
-### 2. **eSNPKaryotyping Plot**
+### 4. **eSNPKaryotyping Plot**
 
 <img width="1145" height="634" alt="Screenshot 2025-10-02 at 10 34 21 AM" src="https://github.com/user-attachments/assets/3df1d16f-3c74-4773-b751-779b5d88725f" />
 
@@ -177,7 +188,7 @@ This section helps interpret key outputs:
 * **Colored segments:** Copy number variations across chromosomes
 * **Interpretation:** Deviations from diploid baseline suggest chromosomal gains/losses.
 
-### 3. **PACNet Heatmap**
+### 5. **PACNet Heatmap**
 
 <img width="6000" height="500" alt="PACNet_heatmap-8" src="https://github.com/user-attachments/assets/13347bf2-b899-4625-9fa3-47b28321fbc5" />
 
@@ -186,14 +197,14 @@ This section helps interpret key outputs:
 * **Color intensity:** Level to which your cell line is indistinguishable from a given transcriptomic geneset (y axis)
 * **Interpretation:** Closer clustering with esc geneset = higher likelihood of pluripotent state.
 
-### 4. **Mycoplasma Detection Plot**
+### 6. **Mycoplasma Detection Plot**
 
 <img width="488" height="78" alt="Screenshot 2025-10-02 at 10 40 39 AM" src="https://github.com/user-attachments/assets/6560bee9-0434-4dbb-9c35-16b7feb4947b" />
 
 * **Bars:** Alignment fraction of reads mapping to mycoplasma genome
 * **Interpretation:** A high proportion indicates likely contamination.
 
-### 5. **Outlier Analysis**
+### 7. **Outlier Analysis**
 
 <img width="760" height="582" alt="Screenshot 2025-10-02 at 10 42 11 AM" src="https://github.com/user-attachments/assets/5ce3bd67-b331-4cd4-a392-dfc235e0f155" />
 
