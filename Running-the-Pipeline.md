@@ -67,6 +67,11 @@ gsutil -m -u [PROJECT_ID] cp \
 | `--cosmic_dir` | COSMIC reference directory | `./cosmic`        |
 | `--project`    | Project name               | `default_project` |
 
+## Additional Arguments
+| Argument       | Description                | Default           |
+| -------------- | -------------------------- | ----------------- |
+| `--keep_files` | Keep intermediate files (BAM, VCF, etc.)? | `true` |
+
 ---
 
 # Running the Pipeline
@@ -112,6 +117,7 @@ singularity exec \
     --ref_dir /ref \ # pass bound reference directory
     --cosmic_dir /cosmic \ # pass bound COSMIC directory
     --project project_name # pass project name (optional)
+    --keep_files true # decide whether or not to keep bulky intermediate files (VCF files, BAM files, etc.)
 ```
 
 ---
