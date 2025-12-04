@@ -167,7 +167,7 @@ This section helps interpret key outputs:
 
 ### 2. **Summary Heatmap**
 
-<img width="1620" height="1116" alt="image" src="https://github.com/user-attachments/assets/9983c900-62ec-4258-a22e-bace81827eb2" />
+<img width="1620" height="900" alt="image" src="https://github.com/user-attachments/assets/9983c900-62ec-4258-a22e-bace81827eb2" />
 
 * **This png file contains information for all samples to show you representative QC metrics across all samples.**
 
